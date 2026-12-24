@@ -1,0 +1,26 @@
+{
+  "name": "universal-learning-skills",
+  "owner": {
+    "name": "Universal Learning Skills Maintainers"
+  },
+  "metadata": {
+    "description": "Universal Learning Skills Pack — adaptive tutoring, exam engine, educational videos, HyperFrames, and interactive labs."
+  },
+  "plugins": [
+    {
+      "name": "universal-learning-skills",
+      "description": "All 7 learning & video skills: universal-learner, learning-video-studio, eureka-skill, manim-video, hyperframes, hyperframes-cli, and hyperframes-registry.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/universal-learner",
+        "./skills/learning-video-studio",
+        "./skills/eureka-skill",
+        "./skills/manim-video",
+        "./skills/hyperframes",
+        "./skills/hyperframes-cli",
+        "./skills/hyperframes-registry"
+      ]
+    }
+  ]
+}

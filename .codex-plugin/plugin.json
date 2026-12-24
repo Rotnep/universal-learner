@@ -1,0 +1,6 @@
+{
+  "name": "universal-learning-skills",
+  "version": "1.0.0",
+  "description": "Modular Agent Skills suite for adaptive learning, Socratic tutoring, 100% slide mastery, multi-discipline exam engine, educational videos, and interactive labs.",
+  "skills": "./skills/"
+}

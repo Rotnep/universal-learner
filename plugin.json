@@ -1,0 +1,11 @@
+{
+  "name": "universal-learning-skills",
+  "displayName": "Universal Learning Skills",
+  "version": "1.0.0",
+  "description": "Adaptive learning, Socratic tutoring, 100% slide mastery, multi-discipline exam engine, educational videos, and interactive learning labs.",
+  "suggestedPrompts": [
+    "ช่วยติวแบบ Socratic ทีละขั้นจากสไลด์หรือหัวข้อที่แนบมา",
+    "ออกข้อสอบพร้อมเฉลยละเอียด ตรวจอัตโนมัติ และ Export PDF",
+    "สร้างวิดีโออธิบายบทเรียนหรือ Interactive Learning Lab จากหัวข้อนี้"
+  ]
+}
