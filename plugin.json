@@ -2,6 +2,9 @@
   "name": "universal-learning-skills",
   "displayName": "Universal Learning Skills",
   "version": "1.0.0",
+  "author": "Rotnep",
+  "homepage": "https://github.com/Rotnep/universal-learner",
+  "repository": "https://github.com/Rotnep/universal-learner",
   "description": "Adaptive learning, Socratic tutoring, 100% slide mastery, multi-discipline exam engine, educational videos, and interactive learning labs.",
   "suggestedPrompts": [
     "ช่วยติวแบบ Socratic ทีละขั้นจากสไลด์หรือหัวข้อที่แนบมา",

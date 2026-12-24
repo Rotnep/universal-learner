@@ -1,6 +1,10 @@
 ---
 name: learning-video-studio
 description: Lean educational video orchestrator for universal-learner and standalone study videos. Routes math, physics, biomechanics vectors, and algorithms to manim-video, and clinical/PT pathways, slide recaps, language drills, exam.json SVG walkthroughs, and 9:16 shorts to hyperframes (with headless Chromium CDP fallback). Enforces the 5-Dimension Arc, Pause & Predict active recall beats with tick/chime cues, Thai Neural TTS normalization, pure-vector Manim equations, and mandatory keyframe visual QA. Use whenever the user asks to create an educational video, explainer animation, study reel, slide recap video, or exam solution walkthrough.
+license: MIT
+metadata:
+  author: Rotnep
+  homepage: https://github.com/Rotnep/universal-learner
 ---
 # Learning Video Studio (Lean v3)
 

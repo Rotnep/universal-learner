@@ -1,6 +1,10 @@
 ---
 name: universal-learner
 description: All-in-one adaptive learning, tutoring, and multi-discipline exam engine. Use for any study, learning, or teaching request including mechanism-first Socratic tutoring (PT, medicine, neuroanatomy, biomechanics, STEM, AI, engineering, business, arts), foreign language & proficiency exam prep (IELTS, JLPT N5-N1, CEFR, TOPIK — Reading & Writing academic/non-academic), Zero-to-Hero Node-based or Module-based roadmaps, 100% multimodal analysis of uploaded slides/files (PDF, DOCX, PPTX, MD with diagrams/OCR), and multi-track exams (Medical/PT Clinical Reasoning [สอบ]/[ทบทวน], Engineering Problem Solving/Design/Debug, Language Reading/Writing with inline SVG figures and Thai/CJK-ready PDF export). Hands off educational explainer videos to learning-video-studio and full interactive learning labs to eureka-skill.
+license: MIT
+metadata:
+  author: Rotnep
+  homepage: https://github.com/Rotnep/universal-learner
 ---
 # Universal Learner
 

@@ -24,19 +24,17 @@ Compatible with:
 
 ## Quick Install — CLI & Coding Agent Harnesses
 
-> Replace `<owner>` with your GitHub username or organization after pushing this repository.
-
 ### Universal Command (`npx skills`)
 
 ```bash
 # Install all 7 skills globally to detected/selected agents
-npx skills add <owner>/universal-learning-skills -g -y
+npx skills add Rotnep/universal-learner -g -y
 
 # Or target specific harnesses explicitly
-npx skills add <owner>/universal-learning-skills -a antigravity claude-code codex pi hermes-agent -g -y
+npx skills add Rotnep/universal-learner -a antigravity claude-code codex pi hermes-agent -g -y
 
 # Install a single skill (e.g., universal-learner)
-npx skills add <owner>/universal-learning-skills --skill universal-learner -g -y
+npx skills add Rotnep/universal-learner --skill universal-learner -g -y
 ```
 
 ---
@@ -46,7 +44,7 @@ npx skills add <owner>/universal-learning-skills --skill universal-learner -g -y
 Native plugin install (uses `plugin.json`):
 
 ```bash
-agy plugin install https://github.com/<owner>/universal-learning-skills
+agy plugin install https://github.com/Rotnep/universal-learner
 # Or from a local clone:
 agy plugin install .
 ```
@@ -54,7 +52,7 @@ agy plugin install .
 Or via Skills CLI (`~/.gemini/config/skills/` globally, `.agents/skills/` per project):
 
 ```bash
-npx skills add <owner>/universal-learning-skills -a antigravity -g -y
+npx skills add Rotnep/universal-learner -a antigravity -g -y
 ```
 
 ---
@@ -64,14 +62,14 @@ npx skills add <owner>/universal-learning-skills -a antigravity -g -y
 Native plugin marketplace (run inside Claude Code; uses `.claude-plugin/marketplace.json`):
 
 ```text
-/plugin marketplace add <owner>/universal-learning-skills
+/plugin marketplace add Rotnep/universal-learner
 /plugin install universal-learning-skills@universal-learning-skills
 ```
 
 Or via Skills CLI (`~/.claude/skills/` globally, `.claude/skills/` per project):
 
 ```bash
-npx skills add <owner>/universal-learning-skills -a claude-code -g -y
+npx skills add Rotnep/universal-learner -a claude-code -g -y
 ```
 
 ---
@@ -81,19 +79,19 @@ npx skills add <owner>/universal-learning-skills -a claude-code -g -y
 Via Skills CLI (`~/.agents/skills/` / `~/.codex/skills/`):
 
 ```bash
-npx skills add <owner>/universal-learning-skills -a codex -g -y
+npx skills add Rotnep/universal-learner -a codex -g -y
 ```
 
 Or via built-in `$skill-installer` inside Codex:
 
 ```text
-$skill-installer https://github.com/<owner>/universal-learning-skills/tree/main/skills/universal-learner
-$skill-installer https://github.com/<owner>/universal-learning-skills/tree/main/skills/learning-video-studio
-$skill-installer https://github.com/<owner>/universal-learning-skills/tree/main/skills/eureka-skill
-$skill-installer https://github.com/<owner>/universal-learning-skills/tree/main/skills/manim-video
-$skill-installer https://github.com/<owner>/universal-learning-skills/tree/main/skills/hyperframes
-$skill-installer https://github.com/<owner>/universal-learning-skills/tree/main/skills/hyperframes-cli
-$skill-installer https://github.com/<owner>/universal-learning-skills/tree/main/skills/hyperframes-registry
+$skill-installer https://github.com/Rotnep/universal-learner/tree/main/skills/universal-learner
+$skill-installer https://github.com/Rotnep/universal-learner/tree/main/skills/learning-video-studio
+$skill-installer https://github.com/Rotnep/universal-learner/tree/main/skills/eureka-skill
+$skill-installer https://github.com/Rotnep/universal-learner/tree/main/skills/manim-video
+$skill-installer https://github.com/Rotnep/universal-learner/tree/main/skills/hyperframes
+$skill-installer https://github.com/Rotnep/universal-learner/tree/main/skills/hyperframes-cli
+$skill-installer https://github.com/Rotnep/universal-learner/tree/main/skills/hyperframes-registry
 ```
 
 Local/team Codex plugin discovery is also wired via `.codex-plugin/plugin.json` and `.agents/plugins/marketplace.json`.
@@ -106,10 +104,10 @@ Native Pi package manager (uses `package.json` `"pi.skills"`):
 
 ```bash
 # Global (~/.pi/agent/settings.json)
-pi install git:github.com/<owner>/universal-learning-skills
+pi install git:github.com/Rotnep/universal-learner
 
 # Project-local (.pi/settings.json)
-pi install git:github.com/<owner>/universal-learning-skills -l
+pi install git:github.com/Rotnep/universal-learner -l
 
 # Local clone or single-session load without installing:
 pi install .
@@ -119,7 +117,7 @@ pi --skill ./skills
 Or via Skills CLI:
 
 ```bash
-npx skills add <owner>/universal-learning-skills -a pi -g -y
+npx skills add Rotnep/universal-learner -a pi -g -y
 ```
 
 ---
@@ -129,20 +127,20 @@ npx skills add <owner>/universal-learning-skills -a pi -g -y
 Via Skills CLI (`~/.hermes/skills/` on Unix, `%LOCALAPPDATA%\hermes\skills\` on Windows):
 
 ```bash
-npx skills add <owner>/universal-learning-skills -a hermes-agent -g -y
+npx skills add Rotnep/universal-learner -a hermes-agent -g -y
 ```
 
 Or via Hermes Skills Hub:
 
 ```bash
-hermes skills tap add <owner>/universal-learning-skills
-hermes skills install <owner>/universal-learning-skills/skills/universal-learner
-hermes skills install <owner>/universal-learning-skills/skills/learning-video-studio
-hermes skills install <owner>/universal-learning-skills/skills/eureka-skill
-hermes skills install <owner>/universal-learning-skills/skills/manim-video
-hermes skills install <owner>/universal-learning-skills/skills/hyperframes
-hermes skills install <owner>/universal-learning-skills/skills/hyperframes-cli
-hermes skills install <owner>/universal-learning-skills/skills/hyperframes-registry
+hermes skills tap add Rotnep/universal-learner
+hermes skills install Rotnep/universal-learner/skills/universal-learner
+hermes skills install Rotnep/universal-learner/skills/learning-video-studio
+hermes skills install Rotnep/universal-learner/skills/eureka-skill
+hermes skills install Rotnep/universal-learner/skills/manim-video
+hermes skills install Rotnep/universal-learner/skills/hyperframes
+hermes skills install Rotnep/universal-learner/skills/hyperframes-cli
+hermes skills install Rotnep/universal-learner/skills/hyperframes-registry
 ```
 
 ---
@@ -152,19 +150,19 @@ hermes skills install <owner>/universal-learning-skills/skills/hyperframes-regis
 **Option A — `llama-agent` (native `llama.cpp` Agent Skills runner; auto-discovers `~/.agents/skills/` and `./.agents/skills/`):**
 
 ```bash
-npx skills add <owner>/universal-learning-skills -a universal -g -y
+npx skills add Rotnep/universal-learner -a universal -g -y
 # Or load directly from a cloned folder:
-llama-agent --skills-path ./universal-learning-skills/skills
+llama-agent --skills-path ./universal-learner/skills
 ```
 
 **Option B — `llama-server` / `llama-cli` (pass `SKILL.md` directly via `-spf` / `--system-prompt-file`):**
 
 ```bash
-git clone https://github.com/<owner>/universal-learning-skills.git
-llama-server -m /path/to/model.gguf -spf universal-learning-skills/skills/universal-learner/SKILL.md --port 8080
+git clone https://github.com/Rotnep/universal-learner.git
+llama-server -m /path/to/model.gguf -spf universal-learner/skills/universal-learner/SKILL.md --port 8080
 
 # Interactive CLI:
-llama-cli -m /path/to/model.gguf -spf universal-learning-skills/skills/universal-learner/SKILL.md
+llama-cli -m /path/to/model.gguf -spf universal-learner/skills/universal-learner/SKILL.md
 ```
 
 **Option C — Full Local Agent Stack (`llama-server` + `pi` / `hermes` / `codex`):**
@@ -184,7 +182,7 @@ Start `llama-server -m /path/to/model.gguf --port 8080`, then connect `pi`, `her
   **Thai:**
   ```text
   ช่วยติดตั้ง/สร้าง Skill ชื่อ universal-learner ให้ฉันจากลิงก์นี้:
-  https://github.com/<owner>/universal-learning-skills/tree/main/skills/universal-learner
+  https://github.com/Rotnep/universal-learner/tree/main/skills/universal-learner
   (หรือจากไฟล์ SKILL.md / .zip ที่ฉันแนบมา)
   โดยอ่าน SKILL.md และไฟล์ใน references/ ให้ครบ แล้วบันทึกเป็น ChatGPT Skill
   (หากแพ็กเกจของฉันยังไม่รองรับ Skills ให้สรุปเป็น Instructions สำหรับ ChatGPT Project และใช้เป็นคำสั่งหลักของแชทนี้แทน)
@@ -193,7 +191,7 @@ Start `llama-server -m /path/to/model.gguf --port 8080`, then connect `pi`, `her
 
   **English:**
   ```text
-  Read the skill files at https://github.com/<owner>/universal-learning-skills/tree/main/skills/universal-learner
+  Read the skill files at https://github.com/Rotnep/universal-learner/tree/main/skills/universal-learner
   (or the attached SKILL.md / .zip), install or create it as a ChatGPT Skill (or configure it as Project / session instructions if Skills aren't enabled on my plan),
   and show the 4-Mode menu so I can start learning immediately.
   ```
@@ -209,7 +207,7 @@ Start `llama-server -m /path/to/model.gguf --port 8080`, then connect `pi`, `her
   **Thai:**
   ```text
   ช่วยติดตั้ง Skill ชื่อ universal-learner ให้ฉันจากลิงก์นี้:
-  https://github.com/<owner>/universal-learning-skills/tree/main/skills/universal-learner
+  https://github.com/Rotnep/universal-learner/tree/main/skills/universal-learner
   (หรือจากไฟล์ SKILL.md / .zip ที่แนบ)
   อ่าน SKILL.md และไฟล์ใน references/ แล้วแพ็ก/บันทึกเป็น Custom Skill ให้พร้อมใช้งาน
   (หากยังเปิด Custom Skills ไม่ได้ ให้ตั้งเป็น Instructions ของ Claude Project นี้แทน)
@@ -218,7 +216,7 @@ Start `llama-server -m /path/to/model.gguf --port 8080`, then connect `pi`, `her
 
   **English:**
   ```text
-  Fetch the skill from https://github.com/<owner>/universal-learning-skills/tree/main/skills/universal-learner
+  Fetch the skill from https://github.com/Rotnep/universal-learner/tree/main/skills/universal-learner
   (or inspect the attached SKILL.md / .zip), package/save it as a Custom Skill (or load it into this Claude Project's instructions if Custom Skills are unavailable),
   and display the Mode Selection Gate so I can choose a study mode.
   ```
@@ -234,7 +232,7 @@ Start `llama-server -m /path/to/model.gguf --port 8080`, then connect `pi`, `her
   **Thai:**
   ```text
   ช่วยสร้างและเปิดใช้งาน Gemini Skill ชื่อ universal-learner จากลิงก์นี้:
-  https://github.com/<owner>/universal-learning-skills/tree/main/skills/universal-learner
+  https://github.com/Rotnep/universal-learner/tree/main/skills/universal-learner
   (หรือจากข้อความ SKILL.md + references/mode-guides.md ที่ฉันแนบ/วาง)
   หากบัญชีนี้ยังใช้ Gems ให้จัดเป็นคำสั่งสำหรับสร้าง Gem หรือใช้เป็นคำสั่งหลักของแชทนี้แทน
   เสร็จแล้วแสดงเมนู 4 โหมดให้ฉันเลือกเริ่มเรียนได้เลย
@@ -243,7 +241,7 @@ Start `llama-server -m /path/to/model.gguf --port 8080`, then connect `pi`, `her
   **English:**
   ```text
   Create and activate a Gemini Skill named universal-learner from
-  https://github.com/<owner>/universal-learning-skills/tree/main/skills/universal-learner
+  https://github.com/Rotnep/universal-learner/tree/main/skills/universal-learner
   (or the pasted SKILL.md + references/mode-guides.md). If this account uses legacy Gems, format it as Gem instructions or apply it for this chat.
   Then show the 4-Mode menu so I can start immediately.
   ```
@@ -299,7 +297,8 @@ pip install -r requirements.txt
 ## Repository Structure
 
 ```text
-universal-learning-skills/
+universal-learner/
+├── LICENSE                             # MIT License (original skills)
 ├── README.md
 ├── THIRD_PARTY_LICENSES.md             # Upstream credits & Apache-2.0 notices
 ├── plugin.json                         # Antigravity (agy) plugin manifest
@@ -315,6 +314,7 @@ universal-learning-skills/
 │   └── plugin.json                     # Codex plugin manifest
 └── skills/
     ├── universal-learner/
+    │   ├── LICENSE (MIT)
     │   ├── SKILL.md
     │   ├── references/
     │   │   ├── mode-guides.md
@@ -326,8 +326,10 @@ universal-learning-skills/
     │       ├── calc_domain_metrics.py
     │       └── calc_pt_metrics.py
     ├── learning-video-studio/
+    │   ├── LICENSE (MIT)
     │   └── SKILL.md
     ├── eureka-skill/
+    │   ├── LICENSE (MIT)
     │   ├── SKILL.md
     │   ├── references/ (3 guides)
     │   └── scripts/verify_lab_html.py
@@ -354,6 +356,12 @@ universal-learning-skills/
 
 ## Credits & Licenses
 
+### Original Skills (MIT License)
+
+- **`universal-learner`**, **`learning-video-studio`**, **`eureka-skill`** — Copyright © 2026 **Rotnep**, licensed under the **MIT License** ([`LICENSE`](LICENSE)).
+
+### Third-Party Skills (Apache-2.0)
+
 Third-party skills bundled in this repository (see [`THIRD_PARTY_LICENSES.md`](THIRD_PARTY_LICENSES.md) for full details and modification notices):
 
 - **`manim-video`** — Created by **Chien Vu (`vumichien`)** ([github.com/vumichien/manim-skill](https://github.com/vumichien/manim-skill)), licensed under **Apache-2.0** ([`skills/manim-video/LICENSE`](skills/manim-video/LICENSE)).
@@ -368,6 +376,6 @@ git init
 git add .
 git commit -m "feat: Universal Learning Skills Pack with cross-harness manifests"
 git branch -M main
-git remote add origin https://github.com/<owner>/universal-learning-skills.git
+git remote add origin https://github.com/Rotnep/universal-learner.git
 git push -u origin main
 ```

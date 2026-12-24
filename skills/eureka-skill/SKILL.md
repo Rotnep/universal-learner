@@ -1,6 +1,10 @@
 ---
 name: eureka-skill
 description: Build clean-room, mechanism-first single-file HTML interactive learning labs, explorable explanations, and domain simulators. Use when creating interactive lessons, live physiology or clinical simulators, biomechanics or 3D visualizers, math/AI/control sandboxes, code step-throughs, or hands-on educational tools in Thai or English. Do NOT use for static read-only diagrams or summaries (use visual-explainer), prompt-copying UI configurators (use playground), narrated educational videos (use learning-video-studio), or printable exams and PDFs (use universal-learner).
+license: MIT
+metadata:
+  author: Rotnep
+  homepage: https://github.com/Rotnep/universal-learner
 ---
 # Eureka Skill
 

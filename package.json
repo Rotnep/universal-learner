@@ -2,6 +2,13 @@
   "name": "universal-learning-skills",
   "version": "1.0.0",
   "private": true,
+  "license": "MIT",
+  "author": "Rotnep",
+  "homepage": "https://github.com/Rotnep/universal-learner",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rotnep/universal-learner.git"
+  },
   "description": "Modular Agent Skills suite for adaptive learning, mechanism-first tutoring, multi-discipline exams, educational videos, and interactive learning labs.",
   "keywords": [
     "pi-package",

@@ -1,6 +1,6 @@
 # Third-Party Licenses & Attributions
 
-This repository bundles the following third-party Agent Skills alongside original skills (`universal-learner`, `learning-video-studio`, and `eureka-skill`, which are authored by the maintainers of this repository).
+This repository bundles the following third-party Agent Skills alongside original skills (`universal-learner`, `learning-video-studio`, and `eureka-skill`), which are authored by **Rotnep** and licensed under the **MIT License** ([`LICENSE`](LICENSE)).
 
 ---
 
